@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@font-face {
+  font-family: "SB Sans Display Semibold";
+  src: url("/sb-sans-display-semibold.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 600;
+  font-style: normal;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --ui-font-sans: "SB Sans Display Semibold", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  html,
+  body,
+  #__nuxt {
+    min-height: 100%;
+    background-color: #000;
+    font-family: "SB Sans Display Semibold", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  body {
+    color: #fff;
+  }
+
+  *,
+  *::before,
+  *::after {
+    font-family: inherit;
+  }
+}
